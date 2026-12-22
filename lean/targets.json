@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "50a1b58a375a6febcd484e05d6cca07ccf7181297d1efd210ebedf41192228f1",
-      "source": {
-        "revision": "2137a2e531e79718ef8e0b7bc6bf7f9844f357f4",
-        "path": "README.md",
-        "sha256": "5433bf6db17ebde9d6ab23ee39460d5f8a7867ec48b7df40ecab091e9eee101d",
-        "authors": [
-          "George E. Andrews",
-          "Mohamed El Bachraoui"
-        ],
-        "locator": "Page 12, Section 6, Remark 3, second congruence",
-        "prior_credit": "George E. Andrews and Mohamed El Bachraoui conjectured this congruence in 2026 as Conjecture 2 in Section 10 of version 2 of arXiv 2410.14190 and recall it in Remark 3 of the selected edition. Koustav Banerjee, Kathrin Bringmann and Mohamed El Bachraoui proved it as Theorem 1.5 of arXiv 2604.02239 by relating the series to the mock theta function omega and to a second order mock theta function of McIntosh."
-      },
       "reading": {
         "en": {
           "statement": "Let $C(q)=\\sum_{n\\ge0}c(n)q^n=\\sum_{n\\ge0}q^{2n+1}\\frac{(-q^{2n+2};q^2)_\\infty}{(q^{2n+1};q^2)_\\infty^2}$, the limit as $k\\to\\infty$ of the two-color partition series $C_k(q)$. Then $c(8n+6)\\equiv0\\pmod 8$ for every $n\\ge0$.",
@@ -36,7 +23,44 @@
           "title": "极限双色划分级数每隔八项系数的模八同余",
           "value": "形式化证明将检验极限双色划分计数的一个拉马努金型同余，其书面证明需借助模拟 theta 函数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The progression starts at index six, where the coefficient is twenty-four. The claim covers every index on it.",
+        "correspondence": {
+          "conclusion": "The coefficient of the limit series at eight n plus six is divisible by eight.",
+          "correspondence": "cCoeff N equals the coefficient of degree N of the infinite product formula, since every omitted factor has degree above N and a summand of index n starts at degree two n plus one. The congruence modulo eight in the integers is the congruence of the edition.",
+          "definitions": "plusPoch a n and minusPoch a n are the finite products of the factors one plus, respectively one minus, a power of q, with exponents starting at a and increasing by two. invOne inverts a series whose coefficient of degree zero is one. cTerm N n is the summand of index n of the limit series, keeping the factors with index at most N, and cCoeff N sums the coefficients of degree N of these summands for n up to N.",
+          "hypotheses": "n is a natural number.",
+          "reviewer": "site-review-dqVcXiF02LkWMry3tbZQEUf7Ge81wZnQxwVB2TF85mI",
+          "scope": "Every natural number n.",
+          "source_statement": "Page 12, Section 6, Remark 3, second congruence: c(8n+6) ≡ 0 (mod 8)"
+        },
+        "dependencies": "Mathlib with file-scope definitions of finite q-Pochhammer products, the inverse of a power series whose coefficient of degree zero is one, Ramanujan's mock theta function omega, the limit series C of the two-color partition series, the signed series with a parameter, the least common multiple of the first odd numbers and eventual periodicity modulo an integer.",
+        "domains": "Coefficients are integers indexed by natural numbers, and the congruence is taken in the integers.",
+        "evidence": {
+          "audit_sha256": "6e284c25c0fe012d62873f028fac6254d1a7c40fe6baa9dd810ffb904c06a5d5",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a600506686431e2f4d9116dd1b6f24d8327851cce835fac6599f1cc5f84d1ed6"
+        },
+        "nonvacuity": "The statement is a universally quantified congruence without hypotheses. Its first instance is the coefficient twenty-four at index six.",
+        "preparer": "site-publication-2137a2e531e79718ef8e0b7bc6bf7f9844f357f4",
+        "reviewer": "site-review-dqVcXiF02LkWMry3tbZQEUf7Ge81wZnQxwVB2TF85mI",
+        "source_sha256": "5433bf6db17ebde9d6ab23ee39460d5f8a7867ec48b7df40ecab091e9eee101d",
+        "target_digest": "50a1b58a375a6febcd484e05d6cca07ccf7181297d1efd210ebedf41192228f1"
+      },
+      "source": {
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Page 12, Section 6, Remark 3, second congruence",
+        "path": "README.md",
+        "prior_credit": "George E. Andrews and Mohamed El Bachraoui conjectured this congruence in 2026 as Conjecture 2 in Section 10 of version 2 of arXiv 2410.14190 and recall it in Remark 3 of the selected edition. Koustav Banerjee, Kathrin Bringmann and Mohamed El Bachraoui proved it as Theorem 1.5 of arXiv 2604.02239 by relating the series to the mock theta function omega and to a second order mock theta function of McIntosh.",
+        "revision": "2137a2e531e79718ef8e0b7bc6bf7f9844f357f4",
+        "sha256": "5433bf6db17ebde9d6ab23ee39460d5f8a7867ec48b7df40ecab091e9eee101d"
+      },
+      "state": "ready",
+      "target_digest": "50a1b58a375a6febcd484e05d6cca07ccf7181297d1efd210ebedf41192228f1"
     }
   }
 }
