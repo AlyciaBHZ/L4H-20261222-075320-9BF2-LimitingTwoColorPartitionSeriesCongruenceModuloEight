@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "c(8n+6) ≡ 0 (mod 8)",
+      "id": "source-claim",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ n : ℕ, cCoeff (8 * n + 6) ≡ 0 [ZMOD 8]",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-2137a2e531e79718ef8e0b7bc6bf7f9844f357f4",
+  "reading": {
+    "en": {
+      "contribution": "Lean statement of the congruence for every index on the progression, with the limit series defined from its product formula.",
+      "credit": "George E. Andrews and Mohamed El Bachraoui conjectured this congruence in 2026 as Conjecture 2 in Section 10 of version 2 of arXiv 2410.14190 and recall it in Remark 3 of the selected edition. Koustav Banerjee, Kathrin Bringmann and Mohamed El Bachraoui proved it as Theorem 1.5 of arXiv 2604.02239 by relating the series to the mock theta function omega and to a second order mock theta function of McIntosh.",
+      "motivation": "A formal proof would check a Ramanujan-type congruence for the limiting two-color partition counts whose written proof passes through mock theta functions.",
+      "statement": "Let $C(q)=\\sum_{n\\ge0}c(n)q^n=\\sum_{n\\ge0}q^{2n+1}\\frac{(-q^{2n+2};q^2)_\\infty}{(q^{2n+1};q^2)_\\infty^2}$, the limit as $k\\to\\infty$ of the two-color partition series $C_k(q)$. Then $c(8n+6)\\equiv0\\pmod 8$ for every $n\\ge0$.",
+      "title": "Congruence modulo eight for every eighth coefficient of the limiting two-color partition series"
+    },
+    "zh": {
+      "contribution": "Lean 命题对该等差数列上的每个下标陈述同余，其中极限级数由乘积公式定义。",
+      "credit": "George E. Andrews 与 Mohamed El Bachraoui 于 2026 年在 arXiv 2410.14190 第二版第 10 节中提出这一同余，即猜想 2，并在本版注 3 中再次提及。Koustav Banerjee、Kathrin Bringmann 与 Mohamed El Bachraoui 在 arXiv 2604.02239 的定理 1.5 中将该级数联系到模拟 theta 函数 omega 与 McIntosh 的一个二阶模拟 theta 函数，从而证明了它。",
+      "motivation": "形式化证明将检验极限双色划分计数的一个拉马努金型同余，其书面证明需借助模拟 theta 函数。",
+      "statement": "设 $C(q)=\\sum_{n\\ge0}c(n)q^n=\\sum_{n\\ge0}q^{2n+1}\\frac{(-q^{2n+2};q^2)_\\infty}{(q^{2n+1};q^2)_\\infty^2}$，即双色划分级数 $C_k(q)$ 当 $k\\to\\infty$ 时的极限。则对每个 $n\\ge0$ 有 $c(8n+6)\\equiv0\\pmod 8$。",
+      "title": "极限双色划分级数每隔八项系数的模八同余"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-075320-9BF2-LimitingTwoColorPartitionSeriesCongruenceModuloEight",
+  "review_scope": {
+    "boundary_cases": "The progression starts at index six, where the coefficient is twenty-four. The claim covers every index on it.",
+    "correspondence": {
+      "conclusion": "The coefficient of the limit series at eight n plus six is divisible by eight.",
+      "correspondence": "cCoeff N equals the coefficient of degree N of the infinite product formula, since every omitted factor has degree above N and a summand of index n starts at degree two n plus one. The congruence modulo eight in the integers is the congruence of the edition.",
+      "definitions": "plusPoch a n and minusPoch a n are the finite products of the factors one plus, respectively one minus, a power of q, with exponents starting at a and increasing by two. invOne inverts a series whose coefficient of degree zero is one. cTerm N n is the summand of index n of the limit series, keeping the factors with index at most N, and cCoeff N sums the coefficients of degree N of these summands for n up to N.",
+      "hypotheses": "n is a natural number.",
+      "reviewer": "site-review-dqVcXiF02LkWMry3tbZQEUf7Ge81wZnQxwVB2TF85mI",
+      "scope": "Every natural number n.",
+      "source_statement": "Page 12, Section 6, Remark 3, second congruence: c(8n+6) ≡ 0 (mod 8)"
+    },
+    "dependencies": "Mathlib with file-scope definitions of finite q-Pochhammer products, the inverse of a power series whose coefficient of degree zero is one, Ramanujan's mock theta function omega, the limit series C of the two-color partition series, the signed series with a parameter, the least common multiple of the first odd numbers and eventual periodicity modulo an integer.",
+    "domains": "Coefficients are integers indexed by natural numbers, and the congruence is taken in the integers.",
+    "nonvacuity": "The statement is a universally quantified congruence without hypotheses. Its first instance is the coefficient twenty-four at index six.",
+    "preparer": "site-publication-2137a2e531e79718ef8e0b7bc6bf7f9844f357f4",
+    "reviewer": "site-review-dqVcXiF02LkWMry3tbZQEUf7Ge81wZnQxwVB2TF85mI",
+    "source_sha256": "5433bf6db17ebde9d6ab23ee39460d5f8a7867ec48b7df40ecab091e9eee101d",
+    "target_digest": "50a1b58a375a6febcd484e05d6cca07ccf7181297d1efd210ebedf41192228f1"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "George E. Andrews",
+      "Mohamed El Bachraoui"
+    ],
+    "locator": "Page 12, Section 6, Remark 3, second congruence",
+    "path": "README.md",
+    "prior_credit": "George E. Andrews and Mohamed El Bachraoui conjectured this congruence in 2026 as Conjecture 2 in Section 10 of version 2 of arXiv 2410.14190 and recall it in Remark 3 of the selected edition. Koustav Banerjee, Kathrin Bringmann and Mohamed El Bachraoui proved it as Theorem 1.5 of arXiv 2604.02239 by relating the series to the mock theta function omega and to a second order mock theta function of McIntosh.",
+    "revision": "2137a2e531e79718ef8e0b7bc6bf7f9844f357f4",
+    "sha256": "5433bf6db17ebde9d6ab23ee39460d5f8a7867ec48b7df40ecab091e9eee101d"
+  },
+  "source_digest": "5433bf6db17ebde9d6ab23ee39460d5f8a7867ec48b7df40ecab091e9eee101d",
+  "sources": {
+    "README.md": {
+      "sha256": "5433bf6db17ebde9d6ab23ee39460d5f8a7867ec48b7df40ecab091e9eee101d"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen PowerSeries\n\n/-- The product of the factors `1 + q ^ (a + 2 * j)` over `j < n`, the q-Pochhammer symbol\n`(-q ^ a; q ^ 2)_n` as an integer power series. -/\nnoncomputable def plusPoch (a n : ℕ) : PowerSeries ℤ :=\n  ∏ j ∈ Finset.range n, (1 + X ^ (a + 2 * j))\n\n/-- The product of the factors `1 - q ^ (a + 2 * j)` over `j < n`, the q-Pochhammer symbol\n`(q ^ a; q ^ 2)_n` as an integer power series. -/\nnoncomputable def minusPoch (a n : ℕ) : PowerSeries ℤ :=\n  ∏ j ∈ Finset.range n, (1 - X ^ (a + 2 * j))\n\n/-- The inverse of an integer power series whose coefficient of degree zero is one. -/\nnoncomputable def invOne (f : PowerSeries ℤ) : PowerSeries ℤ :=\n  invOfUnit f 1\n\n/-- The summand `q ^ (2n+1) (-q ^ (2n+2); q ^ 2)_∞ / ((q ^ (2n+1); q ^ 2)_∞) ^ 2` of the limit\nseries `C(q)`, keeping the factors with index at most `N`. Every factor of degree at most `N`\nis kept, and the omitted factors do not change any coefficient of degree at most `N`. -/\nnoncomputable def cTerm (N n : ℕ) : PowerSeries ℤ :=\n  X ^ (2 * n + 1) * plusPoch (2 * n + 2) (N + 1) * invOne (minusPoch (2 * n + 1) (N + 1)) ^ 2\n\n/-- The coefficient `c(N)` of `q ^ N` in `C(q)`, the sum of the summands over all `n ≥ 0`; a\nsummand with `2n + 1 > N` has no term of degree at most `N`. -/\nnoncomputable def cCoeff (N : ℕ) : ℤ :=\n  ∑ n ∈ Finset.range (N + 1), coeff N (cTerm N n)\n\n/-- Remark 3 of the selected edition, Conjecture 2 of Andrews and El Bachraoui:\n`c(8n + 6) ≡ 0 (mod 8)` for every `n ≥ 0`. -/\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, cCoeff (8 * n + 6) ≡ 0 [ZMOD 8]\n",
+    "state": "preparing",
+    "target_digest": "50a1b58a375a6febcd484e05d6cca07ccf7181297d1efd210ebedf41192228f1"
+  },
+  "target_id": "proposition"
+}
